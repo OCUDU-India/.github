@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ocudu-to-tossi-banner.png" alt="OCUDU India activities have moved to TOSSI Foundation" width="100%" />
+  <img src="./ocudu-to-tossi-banner.png" alt="OCUDU India activities have moved to TOSSI Foundation" width="100%" />
 </p>
 
 # OCUDU India has moved to TOSSI Foundation
